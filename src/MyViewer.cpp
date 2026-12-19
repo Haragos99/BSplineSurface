@@ -28,20 +28,13 @@ MyViewer::MyViewer(QWidget *parent) :
   visualization(Visualization::PLAIN), slicing_dir(0, 0, 1), slicing_scaling(1),
   last_filename("")
 {
-    //QDir* logdir = new QDir();
-    //logdir->mkdir("logs");
-    //QString log_path("logs/log_");
-    //log_path += QDateTime::currentDateTime().toString("yyyy-MM-dd__hh-mm-ss-zzz") + ".txt";
-    //std::ofstream of = std::ofstream(log_path.toStdString());
-    of = std::ofstream("log.txt");
-    std::cerr.rdbuf(of.rdbuf());
-    omerr().rdbuf(of.rdbuf());
+
+  of = std::ofstream("log.txt");
+  std::cerr.rdbuf(of.rdbuf());
+  omerr().rdbuf(of.rdbuf());
   setSelectRegionWidth(10);
   setSelectRegionHeight(10);
   axes.shown = false;
-
-
-  //generateBSMesh(50);
 
 }
 
@@ -736,7 +729,7 @@ void MyViewer::mouseMoveEvent(QMouseEvent *e) {
 
 
 QString MyViewer::helpString() const {
-  QString text("<h2>Sample Framework</h2>"
+  QString text("<h2>BSplineSurface</h2>"
                "<p>This is a minimal framework for 3D mesh manipulation, which can be "
                "extended and used as a base for various projects, for example "
                "prototypes for fairing algorithms, or even displaying/modifying "

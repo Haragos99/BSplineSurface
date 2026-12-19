@@ -1,6 +1,6 @@
 # -*- mode: Makefile -*-
 
-TARGET = sample-framework
+TARGET = BSplineSurface
 CONFIG += c++14 qt opengl debug
 QT += gui widgets opengl xml
 
@@ -12,7 +12,7 @@ QMAKE_CXXFLAGS += -O3
 unix:INCLUDEPATH += /usr/include/eigen3
 unix:LIBS *= -lQGLViewer-qt5 -lOpenMeshCore -lGL -lGLU
 
-RESOURCES = sample-framework.qrc
+RESOURCES = BSplineSurface.qrc
 
 # Optional
 # DEFINES += BETTER_MEAN_CURVATURE

@@ -1,4 +1,6 @@
-sample-framework
+BSplineSurface
+.idea/
+cmake-build-*/
 *~
 .\#*
 *.o
